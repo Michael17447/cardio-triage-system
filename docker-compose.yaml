@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  triage-system:
+    build: .
+    container_name: triage-system
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./output:/app/output   # чтобы графики и модель сохранялись на хосте

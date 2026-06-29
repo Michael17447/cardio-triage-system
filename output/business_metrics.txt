@@ -1,0 +1,4 @@
+cost_model=25500
+cost_all_critical=6750000
+saving=6724500
+n_test=400
